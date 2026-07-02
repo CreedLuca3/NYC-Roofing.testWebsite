@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Best Roofing New York | NYC's most trusted roofing contractor. Roof replacement, repair & emergency services. Licensed & insured. Free estimates.">
+    <title>Best Roofing New York | NYC's #1 Rated Roofing Contractor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy:       #1C3557;
+            --navy-dark:  #0f1f33;
+            --orange:     #E8821A;
+            --orange-dk:  #c96d0e;
+            --white:      #ffffff;
+            --light:      #F5F7FA;
+            --text:       #2d3748;
+            --muted:      #718096;
+            --border:     #e2e8f0;
+            --shadow:     0 4px 24px rgba(0,0,0,.10);
+            --shadow-lg:  0 8px 40px rgba(0,0,0,.18);
+        }
+
+        *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+        html { scroll-behavior:smooth; }
+        body { font-family:'Open Sans',sans-serif; color:var(--text); line-height:1.6; overflow-x:hidden; }
+        h1,h2,h3,h4 { font-family:'Montserrat',sans-serif; }
+        a { text-decoration:none; }
+        img { display:block; width:100%; }
+
+        /* ─── UTILS ──────────────────────────────── */
+        .container { max-width:1200px; margin:0 auto; padding:0 24px; }
+        section { padding:84px 24px; }
+        .label  { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:2px; color:var(--orange); margin-bottom:10px; }
+        .h2     { font-size:38px; font-weight:800; color:var(--navy); line-height:1.15; margin-bottom:14px; }
+        .lead   { font-size:17px; color:var(--muted); line-height:1.75; max-width:620px; }
+        .sec-hdr{ text-align:center; margin-bottom:52px; }
+        .sec-hdr .lead { margin:0 auto; }
+
+        /* ─── NAV ────────────────────────────────── */
+        nav {
+            position:fixed; top:0; left:0; right:0; z-index:999;
+            background:var(--navy-dark);
+            height:68px; padding:0 28px;
+            display:flex; align-items:center; justify-content:space-between;
+            box-shadow:0 2px 20px rgba(0,0,0,.35);
+        }
+        .nav-logo { font-family:'Montserrat',sans-serif; font-weight:800; font-size:20px; color:#fff; }
+        .nav-logo span { color:var(--orange); }
+        .nav-links { display:flex; align-items:center; gap:28px; list-style:none; }
+        .nav-links a { color:rgba(255,255,255,.8); font-size:14px; font-weight:500; transition:color .2s; }
+        .nav-links a:hover { color:var(--orange); }
+        .nav-phone { color:var(--orange) !important; font-weight:700 !important; font-size:15px !important; }
+        .nav-btn {
+            background:var(--orange); color:#fff !important;
+            padding:9px 20px; border-radius:6px; font-weight:700 !important;
+            transition:background .2s !important;
+        }
+        .nav-btn:hover { background:var(--orange-dk) !important; }
+        /* mobile: hide links */
+        @media(max-width:768px){ .nav-links { display:none; } }
+
+        /* ─── HERO ───────────────────────────────── */
+        #hero {
+            min-height:100vh; padding-top:68px;
+            background:linear-gradient(135deg,#0a1424 0%,#1C3557 60%,#1a3d6b 100%);
+            background-size:cover; background-position:center;
+            position:relative; display:flex; align-items:center;
+        }
+        .hero-overlay {
+            position:absolute; inset:0;
+            background:linear-gradient(90deg,rgba(8,18,36,.94) 0%,rgba(8,18,36,.72) 55%,rgba(8,18,36,.38) 100%);
+        }
+        .hero-inner {
+            position:relative; z-index:1;
+            max-width:1200px; margin:0 auto; padding:64px 24px;
+            display:flex; align-items:center; gap:52px;
+        }
+        .hero-copy { flex:1; max-width:560px; }
+        .hero-pill {
+            display:inline-flex; align-items:center; gap:6px;
+            background:var(--orange); color:#fff;
+            font-size:12px; font-weight:700; padding:5px 14px;
+            border-radius:100px; margin-bottom:20px;
+            font-family:'Montserrat',sans-serif; text-transform:uppercase; letter-spacing:.5px;
+        }
+        .hero-h1 { font-size:54px; font-weight:900; color:#fff; line-height:1.08; margin-bottom:18px; }
+        .hero-h1 em { font-style:normal; color:var(--orange); }
+        .hero-sub { font-size:17px; color:rgba(255,255,255,.82); margin-bottom:30px; line-height:1.7; }
+        .hero-trust { display:flex; flex-wrap:wrap; gap:14px; margin-bottom:36px; }
+        .trust-chip {
+            display:flex; align-items:center; gap:8px;
+            background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.15);
+            border-radius:100px; padding:7px 16px;
+            color:rgba(255,255,255,.9); font-size:13px; font-weight:600;
+        }
+        .trust-chip .dot { width:8px; height:8px; border-radius:50%; background:var(--orange); flex-shrink:0; }
+        .hero-stats { display:flex; gap:36px; }
+        .stat-num { font-family:'Montserrat',sans-serif; font-size:34px; font-weight:900; color:var(--orange); line-height:1; }
+        .stat-lbl { font-size:11px; color:rgba(255,255,255,.6); text-transform:uppercase; letter-spacing:.5px; margin-top:3px; }
+
+        /* Form card */
+        .hero-card {
+            width:400px; flex-shrink:0;
+            background:#fff; border-radius:18px; padding:36px 32px;
+            box-shadow:var(--shadow-lg);
+        }
+        .card-hdr { text-align:center; margin-bottom:24px; }
+        .card-hdr h2 { font-size:22px; font-weight:800; color:var(--navy); margin-bottom:6px; }
+        .card-hdr p  { font-size:13px; color:var(--muted); }
+        .card-hdr p strong { color:#16a34a; }
+        .form-field { display:flex; flex-direction:column; gap:4px; margin-bottom:12px; }
+        .form-field label { font-size:13px; font-weight:600; color:var(--text); }
+        .form-field input,
+        .form-field select,
+        .form-field textarea {
+            width:100%; padding:12px 14px;
+            border:1.5px solid var(--border); border-radius:8px;
+            font-size:14px; font-family:'Open Sans',sans-serif; color:var(--text);
+            background:#fff; outline:none; transition:border-color .2s, box-shadow .2s;
+        }
+        .form-field input:focus,
+        .form-field select:focus,
+        .form-field textarea:focus {
+            border-color:var(--orange);
+            box-shadow:0 0 0 3px rgba(232,130,26,.12);
+        }
+        .form-field textarea { resize:none; height:76px; }
+        .form-btn {
+            width:100%; background:var(--orange); color:#fff; border:none;
+            padding:14px; border-radius:8px; font-size:16px; font-weight:700;
+            font-family:'Montserrat',sans-serif; cursor:pointer;
+            transition:background .2s, transform .15s; margin-top:4px;
+        }
+        .form-btn:hover { background:var(--orange-dk); transform:translateY(-1px); }
+        .form-note { text-align:center; font-size:12px; color:var(--muted); margin-top:10px; }
+
+        /* ─── QUOTE FORM POPUP ──────────────────── */
+        .modal-overlay {
+            display:none; position:fixed; inset:0; background:rgba(15,27,51,.6);
+            z-index:1000; align-items:center; justify-content:center; padding:20px;
+            overflow-y:auto;
+        }
+        .modal-overlay.open { display:flex; }
+        .modal-card { position:relative; width:100%; max-width:420px; margin:auto; }
+        .modal-close {
+            position:absolute; top:14px; right:14px; width:32px; height:32px;
+            border:none; background:rgba(0,0,0,.06); border-radius:50%;
+            font-size:20px; line-height:1; cursor:pointer; color:var(--text,#111827);
+        }
+        .modal-close:hover { background:rgba(0,0,0,.12); }
+        body.modal-open { overflow:hidden; }
+
+        /* ─── ABOUT ──────────────────────────────── */
+        #about { background:#fff; }
+        .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+        .about-img-wrap { position:relative; }
+        .about-img-box {
+            border-radius:16px; overflow:hidden; height:440px;
+            background:linear-gradient(135deg,#1C3557,#2d5282);
+            display:flex; flex-direction:column; align-items:center; justify-content:center;
+            color:rgba(255,255,255,.55); font-size:13px; gap:10px;
+        }
+        .about-img-box .ph-icon { font-size:52px; opacity:.5; }
+        .about-years {
+            position:absolute; bottom:28px; right:-20px;
+            background:var(--orange); color:#fff;
+            padding:18px 22px; border-radius:12px; text-align:center;
+            box-shadow:var(--shadow);
+        }
+        .about-years strong { font-family:'Montserrat',sans-serif; font-size:38px; font-weight:900; line-height:1; display:block; }
+        .about-years span { font-size:12px; font-weight:600; }
+        .about-copy .label { text-align:left; }
+        .about-copy .h2   { text-align:left; }
+        .about-copy .lead { margin:0; }
+        .about-copy p+p { margin-top:12px; }
+        .about-feats { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:28px; }
+        .feat { display:flex; align-items:flex-start; gap:12px; }
+        .feat-ico {
+            width:40px; height:40px; flex-shrink:0;
+            background:rgba(232,130,26,.1); border-radius:8px;
+            display:flex; align-items:center; justify-content:center; font-size:18px;
+        }
+        .feat-txt strong { display:block; font-size:14px; font-family:'Montserrat',sans-serif; color:var(--navy); margin-bottom:2px; }
+        .feat-txt span   { font-size:13px; color:var(--muted); }
+        .about-cta {
+            display:inline-flex; align-items:center; gap:8px;
+            background:var(--navy); color:#fff;
+            padding:13px 26px; border-radius:8px;
+            font-family:'Montserrat',sans-serif; font-weight:700; font-size:15px;
+            margin-top:30px; transition:background .2s, transform .15s;
+        }
+        .about-cta:hover { background:var(--navy-dark); transform:translateY(-2px); }
+
+        /* ─── GALLERY ────────────────────────────── */
+        #gallery { background:var(--light); }
+        .gallery-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+        .gal-item {
+            border-radius:12px; overflow:hidden; aspect-ratio:4/3;
+            position:relative; cursor:pointer;
+            background:linear-gradient(135deg,#1C3557,#2d5282);
+        }
+        .gal-item img { width:100%; height:100%; object-fit:cover; transition:transform .4s ease; }
+        .gal-item:hover img { transform:scale(1.06); }
+        .gal-ph {
+            width:100%; height:100%;
+            display:flex; flex-direction:column; align-items:center; justify-content:center;
+            color:rgba(255,255,255,.5); font-size:13px; gap:8px;
+        }
+        .gal-ph .ph-icon { font-size:36px; opacity:.4; }
+        .gal-hover {
+            position:absolute; inset:0;
+            background:rgba(232,130,26,.88);
+            display:flex; align-items:center; justify-content:center;
+            opacity:0; transition:opacity .3s;
+        }
+        .gal-item:hover .gal-hover { opacity:1; }
+        .gal-hover span { color:#fff; font-family:'Montserrat',sans-serif; font-weight:700; font-size:15px; }
+
+        /* ─── REVIEWS ────────────────────────────── */
+        #reviews { background:#fff; }
+        .reviews-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+        .rev-card {
+            background:#fff; border:1.5px solid var(--border); border-radius:16px;
+            padding:26px 22px; box-shadow:var(--shadow);
+            transition:transform .2s, box-shadow .2s;
+        }
+        .rev-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-lg); }
+        .stars { display:flex; gap:3px; margin-bottom:14px; }
+        .stars span { color:#f59e0b; font-size:18px; }
+        .rev-body { font-size:15px; line-height:1.72; font-style:italic; color:var(--text); margin-bottom:20px; }
+        .rev-foot { display:flex; align-items:center; gap:12px; }
+        .rev-av {
+            width:44px; height:44px; border-radius:50%; flex-shrink:0;
+            background:linear-gradient(135deg,var(--navy),var(--orange));
+            display:flex; align-items:center; justify-content:center;
+            color:#fff; font-family:'Montserrat',sans-serif; font-weight:700; font-size:15px;
+        }
+        .rev-name { font-family:'Montserrat',sans-serif; font-weight:700; font-size:14px; color:var(--navy); }
+        .rev-loc  { font-size:12px; color:var(--muted); }
+        .g-badge  { margin-left:auto; display:flex; align-items:center; gap:4px; font-size:12px; color:var(--muted); font-weight:600; }
+        .g-g {
+            font-size:18px; font-weight:900;
+            background:linear-gradient(135deg,#4285F4,#EA4335,#FBBC05,#34A853);
+            -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+        }
+        .reviews-foot { text-align:center; margin-top:36px; font-size:15px; color:var(--muted); }
+        .reviews-foot strong { color:var(--navy); }
+
+        /* ─── SERVICES ───────────────────────────── */
+        #services {
+            background:var(--navy); position:relative; overflow:hidden;
+        }
+        #services::before {
+            content:''; position:absolute;
+            top:-120px; right:-120px; width:450px; height:450px;
+            background:radial-gradient(circle,rgba(232,130,26,.18) 0%,transparent 70%);
+            pointer-events:none;
+        }
+        #services .label { color:rgba(232,130,26,.9); }
+        #services .h2    { color:#fff; }
+        #services .lead  { color:rgba(255,255,255,.65); }
+        .svc-grid {
+            display:flex; flex-wrap:wrap; gap:18px; justify-content:center;
+            position:relative; z-index:1;
+        }
+        .svc-card {
+            flex:1 1 calc(33.333% - 14px); max-width:calc(33.333% - 14px); min-width:260px;
+            background:rgba(255,255,255,.05);
+            border:1px solid rgba(255,255,255,.1);
+            border-radius:16px; padding:28px 24px;
+            transition:background .2s, border-color .2s, transform .2s;
+        }
+        .svc-card:hover { background:rgba(232,130,26,.14); border-color:var(--orange); transform:translateY(-4px); }
+        .svc-ico {
+            width:54px; height:54px; border-radius:12px;
+            background:rgba(232,130,26,.2);
+            display:flex; align-items:center; justify-content:center;
+            font-size:26px; margin-bottom:16px;
+        }
+        .svc-name { font-family:'Montserrat',sans-serif; font-size:18px; font-weight:700; color:#fff; margin-bottom:8px; }
+        .svc-desc { font-size:14px; color:rgba(255,255,255,.62); line-height:1.65; margin-bottom:16px; }
+        .svc-lnk  { display:inline-flex; align-items:center; gap:6px; color:var(--orange); font-size:13px; font-weight:700; font-family:'Montserrat',sans-serif; }
+
+        /* ─── FAQ ────────────────────────────────── */
+        #faq { background:var(--light); }
+        .faq-wrap { max-width:800px; margin:0 auto; }
+        .faq-item {
+            background:#fff; border:1.5px solid var(--border); border-radius:12px;
+            margin-bottom:10px; overflow:hidden; transition:border-color .2s;
+        }
+        .faq-item.open { border-color:var(--orange); }
+        .faq-q {
+            width:100%; background:none; border:none; cursor:pointer;
+            padding:20px 22px; text-align:left;
+            display:flex; justify-content:space-between; align-items:center; gap:16px;
+            font-family:'Montserrat',sans-serif; font-size:16px; font-weight:700; color:var(--navy);
+        }
+        .faq-ico {
+            width:28px; height:28px; flex-shrink:0; border-radius:50%;
+            background:var(--light);
+            display:flex; align-items:center; justify-content:center;
+            font-size:20px; font-weight:400; color:var(--navy);
+            transition:transform .3s, background .2s, color .2s;
+        }
+        .faq-item.open .faq-ico { transform:rotate(45deg); background:var(--orange); color:#fff; }
+        .faq-a { max-height:0; overflow:hidden; transition:max-height .35s ease; padding:0 22px; }
+        .faq-item.open .faq-a { max-height:320px; }
+        .faq-a-inner { padding-bottom:20px; font-size:15px; color:var(--muted); line-height:1.75; }
+
+        /* ─── FOOTER ─────────────────────────────── */
+        footer { background:var(--navy-dark); color:rgba(255,255,255,.75); padding:64px 24px 28px; }
+        .footer-grid {
+            max-width:1200px; margin:0 auto;
+            display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:48px;
+            padding-bottom:48px; border-bottom:1px solid rgba(255,255,255,.1);
+        }
+        .f-logo { font-family:'Montserrat',sans-serif; font-size:20px; font-weight:800; color:#fff; margin-bottom:14px; }
+        .f-logo span { color:var(--orange); }
+        .f-desc { font-size:14px; line-height:1.75; margin-bottom:18px; }
+        .f-contact { display:flex; align-items:center; gap:10px; font-size:14px; margin-bottom:9px; }
+        .f-contact a { color:var(--orange); }
+        .f-title { font-family:'Montserrat',sans-serif; font-weight:700; font-size:14px; color:#fff; margin-bottom:14px; }
+        .f-links { list-style:none; display:flex; flex-direction:column; gap:9px; }
+        .f-links a { color:rgba(255,255,255,.65); font-size:14px; transition:color .2s; }
+        .f-links a:hover { color:var(--orange); }
+        .footer-bottom {
+            max-width:1200px; margin:22px auto 0;
+            display:flex; justify-content:space-between; align-items:center;
+            font-size:13px; color:rgba(255,255,255,.4);
+        }
+
+        /* ─── STICKY MOBILE CTA ──────────────────── */
+        .sticky-cta {
+            display:flex;
+            position:fixed; bottom:22px; right:22px; z-index:9999;
+            background:var(--orange); color:#fff;
+            padding:14px 20px; border-radius:50px;
+            font-family:'Montserrat',sans-serif; font-weight:700; font-size:14px;
+            box-shadow:0 4px 24px rgba(232,130,26,.55);
+            align-items:center; gap:8px;
+            transition:opacity .3s, transform .2s, box-shadow .2s;
+        }
+        .sticky-cta:hover { transform:translateY(-2px); box-shadow:0 8px 32px rgba(232,130,26,.65); }
+        .pulse {
+            width:9px; height:9px; border-radius:50%; background:#fff;
+            animation:pulse 1.6s infinite;
+        }
+        @keyframes pulse {
+            0%,100%{ opacity:1; transform:scale(1); }
+            50%    { opacity:.5; transform:scale(1.4); }
+        }
+
+        /* ─── RESPONSIVE ─────────────────────────── */
+        @media(max-width:1024px){
+            .hero-h1 { font-size:42px; }
+            .hero-card { width:360px; }
+            .about-grid { gap:40px; }
+            .reviews-grid { grid-template-columns:repeat(2,1fr); }
+        }
+
+        @media(max-width:768px){
+            /* sticky CTA visible */
+            .sticky-cta { display:flex; }
+
+            section { padding:56px 20px; }
+            .h2 { font-size:28px; }
+
+            /* hero */
+            .hero-inner { flex-direction:column; padding:40px 20px; gap:32px; }
+            .hero-copy { max-width:100%; text-align:center; }
+            .hero-h1 { font-size:32px; }
+            .hero-trust { justify-content:center; }
+            .hero-stats { justify-content:center; }
+            .hero-card { width:100%; }
+
+            /* about */
+            .about-grid { grid-template-columns:1fr; }
+            .about-years { right:16px; }
+
+            /* gallery */
+            .gallery-grid { grid-template-columns:repeat(2,1fr); }
+
+            /* reviews */
+            .reviews-grid { grid-template-columns:1fr; }
+
+            /* services */
+            .svc-card { flex:1 1 100%; max-width:100%; }
+
+            /* footer */
+            .footer-grid { grid-template-columns:1fr; gap:28px; }
+            .footer-bottom { flex-direction:column; gap:6px; text-align:center; }
+        }
+
+        @media(max-width:480px){
+            .hero-h1 { font-size:26px; }
+            .gallery-grid { grid-template-columns:1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════ -->
+<nav>
+    <a href="#" class="nav-logo">Best Roofing <span>New York</span></a>
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="tel:+17185557663" class="nav-phone">&#128222; (718) 555-7663</a></li>
+        <li><a href="#hero" class="nav-btn js-open-quote-modal">Free Estimate</a></li>
+    </ul>
+</nav>
+
+
+<!-- ═══════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-inner">
+
+        <!-- Copy -->
+        <div class="hero-copy">
+            <div class="hero-pill">&#11088; NYC's #1 Rated Roofing Company</div>
+            <h1 class="hero-h1">New York's Most <em>Trusted Roofers</em></h1>
+            <p class="hero-sub">
+                Licensed &amp; insured roofing contractors serving all 5 boroughs and surrounding areas.
+                We stand behind every project. Or we make it right.
+            </p>
+            <div class="hero-trust">
+                <div class="trust-chip"><div class="dot"></div> Licensed &amp; Insured</div>
+                <div class="trust-chip"><div class="dot"></div> 5-Star Google Rated</div>
+                <div class="trust-chip"><div class="dot"></div> 24/7 Emergency Service</div>
+                <div class="trust-chip"><div class="dot"></div> Free Estimates</div>
+            </div>
+            <div class="hero-stats">
+                <div>
+                    <div class="stat-num">500+</div>
+                    <div class="stat-lbl">Projects Done</div>
+                </div>
+                <div>
+                    <div class="stat-num">15+</div>
+                    <div class="stat-lbl">Years Experience</div>
+                </div>
+                <div>
+                    <div class="stat-num">4.9&#9733;</div>
+                    <div class="stat-lbl">Google Rating</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lead Capture Form Card -->
+        <div class="hero-card">
+            <div class="card-hdr">
+                <h2>Get Your Free Estimate</h2>
+                <p><strong>&#9889; Fast response</strong>, usually within 2 hours</p>
+            </div>
+
+            <!-- Submits directly to HubSpot Forms API (portal 343408914 / form a1f82d4d-1fc0-45b4-b707-e7c8d0700aa5) -->
+            <form id="lead-form" onsubmit="handleSubmit(event)">
+                <div class="form-field">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" placeholder="John Smith" required>
+                </div>
+                <div class="form-field">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="(212) 555-0100" required>
+                </div>
+                <div class="form-field">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="john@email.com" required>
+                </div>
+                <div class="form-field">
+                    <label for="service">What is your request about? *</label>
+                    <select id="service" name="service" required>
+                        <option value="" disabled selected>Select a service&hellip;</option>
+                        <option value="roof_replacement">Roof Replacement</option>
+                        <option value="roof_repair">Roof Repair</option>
+                        <option value="emergency_roof_repair">Emergency Roof Repair</option>
+                        <option value="gutter_installation__repair">Gutter Installation / Repair</option>
+                        <option value="flat_roof__commercial_roofing">Flat Roof / Commercial Roofing</option>
+                        <option value="roof_inspection">Roof Inspection</option>
+                        <option value="other__not_sure">Other / Not Sure</option>
+                    </select>
+                </div>
+                <button type="submit" class="form-btn">Get My Free Estimate &rarr;</button>
+            </form>
+            <p class="form-note">&#128274; No spam. No obligation. 100% free.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     ABOUT US
+════════════════════════════════════════ -->
+<section id="about">
+    <div class="container">
+        <div class="about-grid">
+
+            <div class="about-img-wrap">
+                <!--
+                    Replace this placeholder with an <img> tag:
+                    <img src="your-team-photo.jpg" alt="Best Roofing NY team"
+                         style="width:100%;height:440px;object-fit:cover;border-radius:16px;">
+                -->
+                <div class="about-img-box">
+                    <div class="ph-icon">&#127968;</div>
+                    <span>Replace with team / job-site photo</span>
+                </div>
+                <div class="about-years">
+                    <strong>15+</strong>
+                    <span>Years Serving NYC</span>
+                </div>
+            </div>
+
+            <div class="about-copy">
+                <p class="label">About Best Roofing New York</p>
+                <h2 class="h2">New York Roofers You Can Actually Trust</h2>
+                <p class="lead">
+                    Since 2010, Best Roofing New York has been protecting homes and businesses across
+                    the five boroughs. We're a family-owned company built on honest pricing, quality
+                    craftsmanship, and showing up when we say we will.
+                </p>
+                <p class="lead">
+                    Whether it's a small repair or a full roof replacement, we treat every job like
+                    it's our own home, because in New York, your roof isn't just a structure,
+                    it's your protection against everything the city throws at you.
+                </p>
+                <div class="about-feats">
+                    <div class="feat">
+                        <div class="feat-ico">&#127942;</div>
+                        <div class="feat-txt">
+                            <strong>Licensed &amp; Certified</strong>
+                            <span>NY State licensed, bonded &amp; fully insured</span>
+                        </div>
+                    </div>
+                    <div class="feat">
+                        <div class="feat-ico">&#128106;</div>
+                        <div class="feat-txt">
+                            <strong>Family Owned</strong>
+                            <span>Local New Yorkers, not a big corporation</span>
+                        </div>
+                    </div>
+                    <div class="feat">
+                        <div class="feat-ico">&#9889;</div>
+                        <div class="feat-txt">
+                            <strong>Fast Turnaround</strong>
+                            <span>Most jobs completed in 1&ndash;2 days</span>
+                        </div>
+                    </div>
+                    <div class="feat">
+                        <div class="feat-ico">&#9989;</div>
+                        <div class="feat-txt">
+                            <strong>Satisfaction Guarantee</strong>
+                            <span>We stand behind every job, period</span>
+                        </div>
+                    </div>
+                </div>
+                <a href="#hero" class="about-cta js-open-quote-modal">Get a Free Estimate &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     WORK PHOTOS
+════════════════════════════════════════ -->
+<section id="gallery">
+    <div class="container">
+        <div class="sec-hdr">
+            <p class="label">Our Work</p>
+            <h2 class="h2">Roofing We're Proud Of</h2>
+            <p class="lead">Every project reflects our commitment to quality. Here's a look at recent jobs across New York.</p>
+        </div>
+        <div class="gallery-grid">
+
+            <!--
+                Replace each placeholder div with:
+                <img src="photo1.jpg" alt="Roof replacement Brooklyn">
+            -->
+            <div class="gal-item">
+                <div class="gal-ph"><div class="ph-icon">&#128247;</div><span>Work Photo 1</span></div>
+                <div class="gal-hover"><span>View Project</span></div>
+            </div>
+            <div class="gal-item">
+                <div class="gal-ph"><div class="ph-icon">&#128247;</div><span>Work Photo 2</span></div>
+                <div class="gal-hover"><span>View Project</span></div>
+            </div>
+            <div class="gal-item">
+                <div class="gal-ph"><div class="ph-icon">&#128247;</div><span>Work Photo 3</span></div>
+                <div class="gal-hover"><span>View Project</span></div>
+            </div>
+            <div class="gal-item">
+                <div class="gal-ph"><div class="ph-icon">&#128247;</div><span>Work Photo 4</span></div>
+                <div class="gal-hover"><span>View Project</span></div>
+            </div>
+            <div class="gal-item">
+                <div class="gal-ph"><div class="ph-icon">&#128247;</div><span>Work Photo 5</span></div>
+                <div class="gal-hover"><span>View Project</span></div>
+            </div>
+            <div class="gal-item">
+                <div class="gal-ph"><div class="ph-icon">&#128247;</div><span>Work Photo 6</span></div>
+                <div class="gal-hover"><span>View Project</span></div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     REVIEWS
+════════════════════════════════════════ -->
+<section id="reviews">
+    <div class="container">
+        <div class="sec-hdr">
+            <p class="label">Customer Reviews</p>
+            <h2 class="h2">What New Yorkers Are Saying</h2>
+            <p class="lead">Don't take our word for it. Here's what our customers have to say.</p>
+        </div>
+        <div class="reviews-grid">
+
+            <div class="rev-card">
+                <div class="stars"><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span></div>
+                <p class="rev-body">"Best Roofing NY replaced our entire roof in just 2 days. The crew was professional, kept the site clean, and the price was exactly what they quoted. No surprises. Our new roof looks incredible and we feel so much safer heading into winter."</p>
+                <div class="rev-foot">
+                    <div class="rev-av">JD</div>
+                    <div>
+                        <div class="rev-name">John D.</div>
+                        <div class="rev-loc">Brooklyn, NY</div>
+                    </div>
+                    <div class="g-badge"><span class="g-g">G</span> Google</div>
+                </div>
+            </div>
+
+            <div class="rev-card">
+                <div class="stars"><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span></div>
+                <p class="rev-body">"After a storm damaged our roof, Best Roofing NY came out the same day and had us covered within hours. The repair was done the next morning. Honest pricing, fast work, and they even helped navigate the insurance claim. Couldn't ask for more."</p>
+                <div class="rev-foot">
+                    <div class="rev-av">MS</div>
+                    <div>
+                        <div class="rev-name">Maria S.</div>
+                        <div class="rev-loc">Queens, NY</div>
+                    </div>
+                    <div class="g-badge"><span class="g-g">G</span> Google</div>
+                </div>
+            </div>
+
+            <div class="rev-card">
+                <div class="stars"><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span></div>
+                <p class="rev-body">"Got 4 quotes for my gutter replacement and Best Roofing NY was both the best price and most professional. They showed up on time, finished in one day, and cleaned up everything after. I'm recommending them to everyone I know in the Bronx."</p>
+                <div class="rev-foot">
+                    <div class="rev-av">RK</div>
+                    <div>
+                        <div class="rev-name">Robert K.</div>
+                        <div class="rev-loc">The Bronx, NY</div>
+                    </div>
+                    <div class="g-badge"><span class="g-g">G</span> Google</div>
+                </div>
+            </div>
+
+        </div>
+        <p class="reviews-foot">&#11088; <strong>4.9 out of 5</strong> based on 200+ Google Reviews</p>
+    </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     SERVICES
+════════════════════════════════════════ -->
+<section id="services">
+    <div class="container">
+        <div class="sec-hdr">
+            <p class="label">What We Do</p>
+            <h2 class="h2">Our Roofing Services</h2>
+            <p class="lead">From emergency repairs to full replacements, we handle every roofing need in NYC and beyond.</p>
+        </div>
+        <div class="svc-grid">
+
+            <div class="svc-card">
+                <div class="svc-ico">&#127968;</div>
+                <h3 class="svc-name">Roof Replacement</h3>
+                <p class="svc-desc">Full tear-off and installation of new roofing systems. We work with asphalt shingles, metal, slate, and more, matched to your home and budget.</p>
+                <a href="#hero" class="svc-lnk js-open-quote-modal">Get a quote &rarr;</a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-ico">&#128296;</div>
+                <h3 class="svc-name">Roof Repair</h3>
+                <p class="svc-desc">Leaks, missing shingles, damaged flashing. We diagnose and fix roofing problems fast to stop small issues from becoming expensive ones.</p>
+                <a href="#hero" class="svc-lnk js-open-quote-modal">Get a quote &rarr;</a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-ico">&#9889;</div>
+                <h3 class="svc-name">Emergency Roof Repair</h3>
+                <p class="svc-desc">Storm damage or active leak? We respond 24/7 with emergency tarping and same-day repairs to protect your home right now.</p>
+                <a href="#hero" class="svc-lnk js-open-quote-modal">Get a quote &rarr;</a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-ico">&#128167;</div>
+                <h3 class="svc-name">Gutter Installation &amp; Repair</h3>
+                <p class="svc-desc">Protect your foundation with proper drainage. We install, repair, and clean gutters for all New York home styles and sizes.</p>
+                <a href="#hero" class="svc-lnk js-open-quote-modal">Get a quote &rarr;</a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-ico">&#127970;</div>
+                <h3 class="svc-name">Flat Roof &amp; Commercial Roofing</h3>
+                <p class="svc-desc">Expert flat roof installation and repair for apartments, commercial buildings, and mixed-use properties across all five boroughs.</p>
+                <a href="#hero" class="svc-lnk js-open-quote-modal">Get a quote &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     FAQ
+════════════════════════════════════════ -->
+<section id="faq">
+    <div class="container">
+        <div class="sec-hdr">
+            <p class="label">FAQ</p>
+            <h2 class="h2">Frequently Asked Questions</h2>
+            <p class="lead">Everything you need to know before hiring a roofer in New York.</p>
+        </div>
+        <div class="faq-wrap">
+
+            <div class="faq-item">
+                <button class="faq-q" onclick="toggleFaq(this)">
+                    How much does a roof replacement cost in New York?
+                    <div class="faq-ico">+</div>
+                </button>
+                <div class="faq-a">
+                    <div class="faq-a-inner">Roof replacement in New York typically ranges from $8,000 to $25,000+ depending on the roof size, pitch, material, and complexity. We provide free, no-obligation written estimates so you get an accurate number for your specific home. No guessing games.</div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q" onclick="toggleFaq(this)">
+                    How long does a roof replacement take?
+                    <div class="faq-ico">+</div>
+                </button>
+                <div class="faq-a">
+                    <div class="faq-a-inner">Most residential roof replacements in New York are completed in 1–2 days. Larger or more complex roofs may take 3–5 days. We'll give you a specific timeline during your free estimate so you can plan accordingly.</div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q" onclick="toggleFaq(this)">
+                    Do you offer free estimates?
+                    <div class="faq-ico">+</div>
+                </button>
+                <div class="faq-a">
+                    <div class="faq-a-inner">Yes, 100% free, no-obligation estimates. Fill out the form above or call us directly. We'll schedule a convenient time to inspect your roof and provide a detailed written estimate, usually within 24 hours.</div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q" onclick="toggleFaq(this)">
+                    Are you licensed and insured in New York?
+                    <div class="faq-ico">+</div>
+                </button>
+                <div class="faq-a">
+                    <div class="faq-a-inner">Absolutely. Best Roofing New York is fully licensed by New York State, bonded, and carries comprehensive general liability and workers' compensation insurance. We're happy to provide proof of insurance before any work begins.</div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q" onclick="toggleFaq(this)">
+                    Do you help with insurance claims for storm damage?
+                    <div class="faq-ico">+</div>
+                </button>
+                <div class="faq-a">
+                    <div class="faq-a-inner">Yes. We work with all major insurance companies and can help you navigate the claims process. We'll document everything needed and communicate directly with your adjuster, making the process as stress-free as possible for you.</div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q" onclick="toggleFaq(this)">
+                    What roofing materials do you work with?
+                    <div class="faq-ico">+</div>
+                </button>
+                <div class="faq-a">
+                    <div class="faq-a-inner">We work with all major materials: asphalt shingles (3-tab and architectural), metal roofing, flat roof systems (EPDM, TPO, modified bitumen), slate, cedar shake, and more. We'll recommend the best option for your home's style, budget, and New York's specific climate demands.</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer>
+    <div class="footer-grid">
+
+        <div>
+            <div class="f-logo">Best Roofing <span>New York</span></div>
+            <p class="f-desc">New York's trusted roofing contractor since 2010. Licensed, insured, and committed to protecting your home with quality craftsmanship and honest pricing.</p>
+            <!-- UPDATE phone / email below -->
+            <div class="f-contact">&#128222; <a href="tel:+17185557663">(718) 555-7663</a></div>
+            <div class="f-contact">&#9993;&#65039; <a href="mailto:info@bestroofingny.com" style="color:rgba(255,255,255,.65);">info@bestroofingny.com</a></div>
+            <div class="f-contact">&#128205; Serving all 5 boroughs &amp; surrounding areas</div>
+        </div>
+
+        <div>
+            <div class="f-title">Services</div>
+            <ul class="f-links">
+                <li><a href="#services">Roof Replacement</a></li>
+                <li><a href="#services">Roof Repair</a></li>
+                <li><a href="#services">Emergency Repair</a></li>
+                <li><a href="#services">Gutter Services</a></li>
+                <li><a href="#services">Flat &amp; Commercial</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <div class="f-title">Company</div>
+            <ul class="f-links">
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#gallery">Our Work</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <div class="f-title">Areas We Serve</div>
+            <ul class="f-links">
+                <li><a href="#">Brooklyn</a></li>
+                <li><a href="#">Queens</a></li>
+                <li><a href="#">The Bronx</a></li>
+                <li><a href="#">Staten Island</a></li>
+                <li><a href="#">Manhattan</a></li>
+                <li><a href="#">Long Island</a></li>
+            </ul>
+        </div>
+
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 Best Roofing New York. All rights reserved.</span>
+        <span>Licensed &bull; Insured &bull; NYC Roofing Contractor</span>
+    </div>
+</footer>
+
+
+<!-- ═══════════════════════════════════════
+     MOBILE STICKY CTA (bottom-right, mobile only)
+════════════════════════════════════════ -->
+<a href="#hero" class="sticky-cta js-open-quote-modal" id="stickyCta">
+    <div class="pulse"></div>
+    Get a Free Quote
+</a>
+
+
+<!-- ═══════════════════════════════════════
+     QUOTE FORM POPUP (same form/design as hero, triggered from any "quote/estimate" CTA)
+════════════════════════════════════════ -->
+<div class="modal-overlay" id="quoteModal">
+    <div class="hero-card modal-card">
+        <button type="button" class="modal-close" id="quoteModalClose" aria-label="Close">&times;</button>
+        <div class="card-hdr">
+            <h2>Get Your Free Estimate</h2>
+            <p><strong>&#9889; Fast response</strong>, usually within 2 hours</p>
+        </div>
+
+        <form id="lead-form-modal" onsubmit="handleSubmit(event)">
+            <div class="form-field">
+                <label for="modal-name">Full Name *</label>
+                <input type="text" id="modal-name" name="name" placeholder="John Smith" required>
+            </div>
+            <div class="form-field">
+                <label for="modal-phone">Phone Number *</label>
+                <input type="tel" id="modal-phone" name="phone" placeholder="(212) 555-0100" required>
+            </div>
+            <div class="form-field">
+                <label for="modal-email">Email Address *</label>
+                <input type="email" id="modal-email" name="email" placeholder="john@email.com" required>
+            </div>
+            <div class="form-field">
+                <label for="modal-service">What is your request about? *</label>
+                <select id="modal-service" name="service" required>
+                    <option value="" disabled selected>Select a service&hellip;</option>
+                    <option value="roof_replacement">Roof Replacement</option>
+                    <option value="roof_repair">Roof Repair</option>
+                    <option value="emergency_roof_repair">Emergency Roof Repair</option>
+                    <option value="gutter_installation__repair">Gutter Installation / Repair</option>
+                    <option value="flat_roof__commercial_roofing">Flat Roof / Commercial Roofing</option>
+                    <option value="roof_inspection">Roof Inspection</option>
+                    <option value="other__not_sure">Other / Not Sure</option>
+                </select>
+            </div>
+            <button type="submit" class="form-btn">Get My Free Estimate &rarr;</button>
+        </form>
+        <p class="form-note">&#128274; No spam. No obligation. 100% free.</p>
+    </div>
+</div>
+
+
+<script>
+    /* FAQ accordion */
+    function toggleFaq(btn) {
+        const item = btn.parentElement;
+        const wasOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+        if (!wasOpen) item.classList.add('open');
+    }
+
+    /* Hide sticky CTA while hero form is visible */
+    const heroEl   = document.getElementById('hero');
+    const stickyEl = document.getElementById('stickyCta');
+    const obs = new IntersectionObserver(([e]) => {
+        stickyEl.style.opacity      = e.isIntersecting ? '0' : '1';
+        stickyEl.style.pointerEvents = e.isIntersecting ? 'none' : 'auto';
+    }, { threshold: 0.25 });
+    obs.observe(heroEl);
+
+    /* Smooth scroll for anchor links (skips quote-popup triggers, handled separately below) */
+    document.querySelectorAll('a[href^="#"]:not(.js-open-quote-modal)').forEach(a => {
+        a.addEventListener('click', e => {
+            const target = document.querySelector(a.getAttribute('href'));
+            if (target) { e.preventDefault(); target.scrollIntoView({ behavior:'smooth', block:'start' }); }
+        });
+    });
+
+    /* Quote form popup: opened from any "quote/estimate" CTA on the page */
+    const quoteModal = document.getElementById('quoteModal');
+
+    function openQuoteModal(e) {
+        if (e) e.preventDefault();
+        quoteModal.classList.add('open');
+        document.body.classList.add('modal-open');
+    }
+
+    function closeQuoteModal() {
+        quoteModal.classList.remove('open');
+        document.body.classList.remove('modal-open');
+    }
+
+    document.querySelectorAll('.js-open-quote-modal').forEach(el => {
+        el.addEventListener('click', openQuoteModal);
+    });
+    document.getElementById('quoteModalClose').addEventListener('click', closeQuoteModal);
+    quoteModal.addEventListener('click', e => { if (e.target === quoteModal) closeQuoteModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeQuoteModal(); });
+
+    /* Submits lead form directly to HubSpot */
+    const HUBSPOT_PORTAL_ID = '343408914';
+    const HUBSPOT_FORM_GUID = 'a1f82d4d-1fc0-45b4-b707-e7c8d0700aa5';
+
+    function handleSubmit(e) {
+        e.preventDefault();
+        const form = e.target;
+        const btn = form.querySelector('.form-btn');
+        btn.disabled = true;
+
+        const url = `https://api.hsforms.com/submissions/v3/integration/submit/${HUBSPOT_PORTAL_ID}/${HUBSPOT_FORM_GUID}`;
+        const payload = {
+            fields: [
+                { name: 'firstname', value: form.querySelector('[name="name"]').value },
+                { name: 'phone', value: form.querySelector('[name="phone"]').value },
+                { name: 'email', value: form.querySelector('[name="email"]').value },
+                { name: 'request_class', value: form.querySelector('[name="service"]').value }
+            ],
+            context: { pageUri: window.location.href, pageName: document.title }
+        };
+
+        fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        })
+        .then(res => {
+            if (!res.ok) throw new Error('submit failed');
+            btn.textContent = '✓ Submitted! We\'ll be in touch soon.';
+            btn.style.background = '#16a34a';
+        })
+        .catch(() => {
+            btn.textContent = 'Something went wrong — try again';
+            btn.disabled = false;
+        });
+    }
+</script>
+
+</body>
+</html>
